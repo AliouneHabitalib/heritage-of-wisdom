@@ -34,7 +34,9 @@ serve(async (req) => {
       Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!,
     );
 
-    const amount = 5000; // 5 000 FCFA
+    // Prix : 19,99 € converti en FCFA au taux fixe officiel (1 € = 655,957 XOF)
+    // PayDunya n'encaisse qu'en XOF ; 19,99 € ≈ 13 113 FCFA
+    const amount = 13113;
     const currency = "XOF";
 
     const { data: order, error: orderError } = await supabase
