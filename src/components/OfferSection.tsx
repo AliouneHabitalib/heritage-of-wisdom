@@ -99,8 +99,7 @@ const OfferSection = () => {
 
                 <div className="pt-4 space-y-3">
                   <div className="flex items-baseline gap-3 mb-2 flex-wrap">
-                    <span className="text-4xl font-display font-bold text-primary">5 000 FCFA</span>
-                    <span className="text-lg text-muted-foreground">/ 19,99 €</span>
+                    <span className="text-4xl font-display font-bold text-primary">19,99 €</span>
                   </div>
 
                   <input
