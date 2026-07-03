@@ -1,0 +1,1 @@
+ALTER TABLE public.orders ALTER COLUMN amount SET DEFAULT 13113;
