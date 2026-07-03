@@ -4,6 +4,7 @@ import { Download, Gift, BookOpen, Loader2 } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { toast } from "sonner";
 import bookBanner from "@/assets/oumy-banner2.jpeg";
+import paymentIcons from "@/assets/payment-icons.png.asset.json";
 
 const OfferSection = () => {
   const [loading, setLoading] = useState<null | "paypal" | "paydunya">(null);
@@ -151,6 +152,15 @@ const OfferSection = () => {
                       "Payer avec PayPal (international)"
                     )}
                   </motion.button>
+
+                  <div className="pt-2 flex justify-center">
+                    <img
+                      src={paymentIcons.url}
+                      alt="Moyens de paiement acceptés : Orange Money, Wave, Free Money, Mastercard, Visa, E-Money"
+                      className="w-full max-w-md h-auto object-contain"
+                      loading="lazy"
+                    />
+                  </div>
 
                   <p className="text-center text-muted-foreground text-sm mt-3">
                     Paiement 100% sécurisé · Mobile Money, Wave, carte bancaire ou PayPal
