@@ -104,9 +104,13 @@ const PaymentSuccess = () => {
         {status === "pending" && (
           <>
             <Loader2 className="w-16 h-16 text-primary mx-auto animate-spin" />
-            <h1 className="text-2xl font-display">Paiement en cours de traitement</h1>
+            <h1 className="text-2xl font-display">
+              {provider === "wave" ? "Reçu en cours de vérification" : "Paiement en cours de traitement"}
+            </h1>
             <p className="text-muted-foreground">
-              Votre paiement est en cours de confirmation. Cette page se mettra à jour automatiquement.
+              {provider === "wave"
+                ? "Votre reçu a bien été enregistré. Le téléchargement se débloquera automatiquement après confirmation du paiement."
+                : "Votre paiement est en cours de confirmation. Cette page se mettra à jour automatiquement."}
             </p>
           </>
         )}
@@ -132,7 +136,7 @@ const PaymentSuccess = () => {
               </motion.a>
             )}
             <p className="text-sm text-muted-foreground">
-              Un lien de téléchargement a également été envoyé à votre adresse email.
+              Si le téléchargement ne démarre pas, utilisez le bouton ci-dessus.
             </p>
           </>
         )}

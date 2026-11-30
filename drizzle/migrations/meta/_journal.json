@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796059749737,
+      "tag": "0000_add_wave_receipt_to_orders",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796059774210,
+      "tag": "0001_secure_payment_receipts_storage",
+      "breakpoints": true
+    }
+  ]
+}

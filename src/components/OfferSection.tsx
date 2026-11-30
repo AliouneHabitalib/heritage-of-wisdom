@@ -1,11 +1,9 @@
 import { motion } from "framer-motion";
-import { Download, Gift, BookOpen, Waves, ExternalLink, MessageCircle } from "lucide-react";
+import { Download, Gift, BookOpen, Waves, ExternalLink } from "lucide-react";
 import bookBanner from "@/assets/oumy-banner2.jpeg";
+import WaveReceiptUpload from "@/components/WaveReceiptUpload";
 
 const WAVE_PAYMENT_URL = "https://pay.wave.com/m/M_sn_Aix0xKrbNhnP/c/sn/";
-const WHATSAPP_DELIVERY_URL = `https://wa.me/221772292392?text=${encodeURIComponent(
-  "Bonjour, je viens de payer 5 000 FCFA pour le livre La Sagesse d'une Mère. Je vous envoie mon reçu Wave pour recevoir mon PDF.",
-)}`;
 
 const OfferSection = () => {
   return (
@@ -79,22 +77,10 @@ const OfferSection = () => {
                   </motion.a>
 
                   <p className="text-center text-muted-foreground text-sm mt-3">
-                    Après votre paiement, revenez sur cette page pour récupérer votre livre.
+                    Après votre paiement, revenez sur cette page et déposez votre reçu.
                   </p>
 
-                  <a
-                    href={WHATSAPP_DELIVERY_URL}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-full py-3 px-6 font-display font-semibold border border-primary/30 text-primary hover:bg-primary/5 rounded-lg transition-all flex items-center justify-center gap-2"
-                  >
-                    <MessageCircle className="w-5 h-5" />
-                    J’ai payé : recevoir mon livre
-                  </a>
-
-                  <p className="text-center text-muted-foreground text-xs">
-                    Envoyez votre reçu Wave sur WhatsApp pour recevoir le PDF.
-                  </p>
+                  <WaveReceiptUpload />
                 </div>
               </div>
             </div>
