@@ -58,7 +58,7 @@ const OfferSection = () => {
 
                 <div className="pt-4 space-y-4">
                   <div className="flex items-baseline gap-3 mb-2 flex-wrap">
-                    <span className="text-4xl font-display font-bold text-primary">19,99 €</span>
+                    <span className="text-4xl font-display font-bold text-primary">5 000 FCFA</span>
                   </div>
 
                   <motion.a
@@ -68,7 +68,7 @@ const OfferSection = () => {
                     whileHover={{ scale: 1.03 }}
                     whileTap={{ scale: 0.97 }}
                     className="w-full py-4 px-8 text-lg font-display font-semibold bg-primary hover:bg-primary/90 text-primary-foreground rounded-lg shadow-gold transition-all flex items-center justify-center gap-3"
-                    aria-label="Payer 19,99 euros avec Wave"
+                    aria-label="Payer 5 000 FCFA avec Wave"
                   >
                     <Waves className="w-6 h-6" />
                     Payer avec Wave

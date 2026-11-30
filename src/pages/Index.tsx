@@ -25,8 +25,8 @@ const bookJsonLd = {
   image: "https://heritage-of-wisdom.lovable.app/og-image.jpg",
   offers: {
     "@type": "Offer",
-    price: "19.99",
-    priceCurrency: "EUR",
+    price: "5000",
+    priceCurrency: "XOF",
     availability: "https://schema.org/InStock",
   },
 };
